@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lympus Kingdom</string>
+
+    <string name="title_line_one">OLYMPUS</string>
+    <string name="title_line_two">KINGDOM</string>
+    <string name="splash_subtitle">READ THE ECHOES. SEAL THE PASS.</string>
+    <string name="loading">LOADING</string>
+
+    <string name="menu_title">OLYMPUS KINGDOM</string>
+    <string name="menu_tagline">MARK EVERY GATE, THEN SEND THE PILGRIM</string>
+    <string name="menu_empty">NO ECHOES RECORDED YET</string>
+    <string name="stat_best_echo">BEST ECHO</string>
+    <string name="stat_sites_cleared">SITES CLEARED</string>
+    <string name="stat_gates_read">GATES READ</string>
+    <string name="site_chip">SITE %1$d</string>
+    <string name="play">PLAY</string>
+    <string name="game_rules">GAME RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+
+    <string name="game_gates_marked">%1$d OF %2$d GATES MARKED</string>
+    <string name="game_hint">PRESS A GATE TO CYCLE ITS MARK: UNKNOWN - CLEAR - SEALED</string>
+    <string name="game_empty_strip">NO ECHO RECORDED YET - PICK A STELE</string>
+    <string name="stele_label">STELE %1$d</string>
+    <string name="trace_beats">%1$d BEATS</string>
+    <string name="trace_route">ROUTE %1$d</string>
+    <string name="trace_delta">DELTA %1$d</string>
+    <string name="delta_difference">DELTA DIFFERENCE: %1$d BEATS</string>
+    <string name="chip_seals">SEALS %1$d</string>
+    <string name="chip_pulses">PULSES %1$d</string>
+    <string name="chip_resonance">x%1$s</string>
+    <string name="controls_caption">VERIFY ROUTE FROM SHRINE TO SHRINE</string>
+    <string name="drop_pulse">DROP PULSE</string>
+    <string name="go">GO</string>
+    <string name="oracle_hint">ORACLE HINT</string>
+    <string name="status_disagree">ECHOES DISAGREE</string>
+    <string name="status_unmarked">A GATE IS STILL UNMARKED</string>
+    <string name="status_listening">ROUTE LIT - READY TO RECORD</string>
+    <string name="status_walking">THE PILGRIM IS WALKING</string>
+    <string name="shrine_a">SHRINE A</string>
+    <string name="shrine_b">SHRINE B</string>
+    <string name="gate_unknown">?</string>
+    <string name="mark_done">✓</string>
+
+    <string name="pause_title">PAUSED</string>
+    <string name="resume">RESUME</string>
+
+    <string name="result_solved_title">ROUTE CONFIRMED</string>
+    <string name="result_solved_sub">THE PILGRIM REACHED SHRINE B</string>
+    <string name="result_ridge_title">THE RIDGE SHIFTED</string>
+    <string name="result_ridge_sub">THE ECHOES HAVE FADED</string>
+    <string name="result_seals_title">THE PASS STAYS SHUT</string>
+    <string name="result_seals_sub">TOO MANY FALSE READINGS</string>
+    <string name="score_site">SITE SCORE</string>
+    <string name="score_time">TIME BONUS</string>
+    <string name="score_pulses">UNSPENT PULSES</string>
+    <string name="score_seals">UNBROKEN SEALS</string>
+    <string name="score_resonance">RESONANCE</string>
+    <string name="score_total">TOTAL</string>
+    <string name="new_best">BEST ECHO BEATEN</string>
+    <string name="best_value">BEST %1$s</string>
+    <string name="next_site">NEXT SITE</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="try_again">TRY AGAIN</string>
+
+    <string name="rules_one_title">STAND AT A STELE</string>
+    <string name="rules_one_body">Pick a carved station. Its listening route to Shrine A lights up on the map.</string>
+    <string name="rules_two_title">RECORD THE ECHO</string>
+    <string name="rules_two_body">One pulse charge buys one recording. The trace shows every beat it took to come back.</string>
+    <string name="rules_three_title">READ THE DELAY</string>
+    <string name="rules_three_body">Beats minus route length equals the sum of the engraved weights of the gates that are open on that route.</string>
+    <string name="rules_four_title">PROVE THE ROUTE</string>
+    <string name="rules_four_body">Mark every gate, then send the pilgrim from Shrine A to Shrine B.</string>
+    <string name="rules_example_title">WORKED EXAMPLE</string>
+    <string name="rules_example_body">ROUTE 4 · ECHO 11 · DELTA 7 - the open gates on this route add up to 7: either the gate engraved 7, or the pair 2 and 5. A second recording tells you which.</string>
+    <string name="rules_legend_title">TRACE LEGEND</string>
+    <string name="legend_route">TEAL BAR · ROUTE SEGMENT</string>
+    <string name="legend_gate">AMBER BLOCK · CLEAR GATE DELAY</string>
+    <string name="legend_return">BRIGHT SPIKE · THE RETURN</string>
+
+    <string name="setting_audio">AUDIO ECHOES</string>
+    <string name="setting_trace">TRACE STYLE</string>
+    <string name="trace_bars">BARS</string>
+    <string name="trace_wave">WAVE</string>
+    <string name="setting_tremor">TREMOR PRESSURE</string>
+    <string name="tremor_tense">TENSE</string>
+    <string name="tremor_calm">CALM</string>
+    <string name="reset_progress">RESET PROGRESS</string>
+    <string name="reset_message">This clears the best echo, every cleared site and the resonance record.</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="cancel">CANCEL</string>
+    <string name="progress_cleared">PROGRESS CLEARED</string>
+
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="state_open">open</string>
+    <string name="state_sealed">sealed</string>
+    <string name="state_unmarked">unmarked</string>
+    <string name="state_locked">locked</string>
+    <string name="state_selected">selected</string>
+    <string name="state_ready">ready</string>
+
+    <string name="cd_shrine">Marble shrine with a lit brazier</string>
+    <string name="cd_back_to_menu">Back to menu</string>
+    <string name="cd_pause">Pause the round</string>
+    <string name="cd_stele">Carved listening stele</string>
+    <string name="cd_gate">Mountain gate, weight %1$d</string>
+    <string name="cd_medallion">Resonance medallion</string>
+
+    <string name="site_one">THE LOW STEPS</string>
+    <string name="site_two">BRAZIER PASS</string>
+    <string name="site_three">THE WIND STAIR</string>
+    <string name="site_four">THE KORE NOTCH</string>
+    <string name="site_five">THE TWIN SHRINES</string>
+    <string name="site_six">STORMGATE</string>
+    <string name="site_seven">THE LONG ECHO</string>
+    <string name="site_eight">THRONE RIDGE</string>
+</resources>
